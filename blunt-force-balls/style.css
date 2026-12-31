@@ -17,11 +17,11 @@ img,video{display:block;max-width:100%;height:auto}
 .hero video.runs{opacity:1}
 .hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#0d0b09d9 0,#0d0b0966 42%,transparent 60%),linear-gradient(0deg,var(--shaft),transparent 22%)}
 .words{position:relative;z-index:1;width:min(42vw,560px);margin:32px var(--gutter) 56px}
-.title{position:relative;width:min(100%,100svh - 300px);min-width:180px;aspect-ratio:1100/1275}
+.title{position:relative;width:min(100%,100svh - 300px);min-width:180px;aspect-ratio:1100/1279}
 .title span{position:absolute;inset:0;background:url(pictures/title.webp) 0 0/100% 100%;animation:slam .17s cubic-bezier(.5,0,1,.6) backwards}
-.title span:nth-child(1){clip-path:inset(0 0 66.4% 0);transform-origin:50% 17%;animation-delay:.35s}
-.title span:nth-child(2){clip-path:inset(33.6% 0 33.4% 0);transform-origin:50% 50%;animation-delay:.8s}
-.title span:nth-child(3){clip-path:inset(66.6% 0 0 0);transform-origin:50% 83%;animation-delay:1.25s}
+.title span:nth-child(1){clip-path:inset(0 0 66.6% 0);transform-origin:50% 17%;animation-delay:.35s}
+.title span:nth-child(2){clip-path:inset(33.4% 0 33.9% 0);transform-origin:50% 50%;animation-delay:.8s}
+.title span:nth-child(3){clip-path:inset(66.1% 0 0 0);transform-origin:50% 83%;animation-delay:1.25s}
 @keyframes slam{from{transform:scale(2.6);opacity:0}30%{opacity:1}to{transform:none}}
 .stage{animation:jolt .3s .52s,jolt .3s .97s,jolt .45s 1.42s}
 @keyframes jolt{0%{transform:translateY(12px) rotate(.4deg)}35%{transform:translateY(-6px) rotate(-.3deg)}70%{transform:translateY(3px)}to{transform:none}}
